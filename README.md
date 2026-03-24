@@ -1,6 +1,5 @@
 # black-white
-
-This template should help get you started developing with Vue 3 in Vite.
+简单的黑白棋游戏，支持人机，分初中高级
 
 ## Recommended IDE Setup
 
